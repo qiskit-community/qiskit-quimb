@@ -1,5 +1,5 @@
 [build-system]
-requires = ["flit_core"]
+requires = ["flit_core>=3.11"]
 build-backend = "flit_core.buildapi"
 
 [project]
@@ -8,9 +8,9 @@ description = "Simulate Qiskit circuits using quimb"
 version = "0.0.11.dev"
 requires-python = ">=3.10"
 readme = "README.md"
-license = { file = "LICENSE" }
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 classifiers = [
-    "License :: OSI Approved :: Apache Software License",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3 :: Only",
     "Programming Language :: Python :: 3.10",
